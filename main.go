@@ -8,6 +8,12 @@ func calculate(a, b int, op string){
 		fmt.Printf("%d\n", (a+b))
 	}else if(op == "-"){
 		fmt.Printf("%d\n", (a-b))
+	}else if(op == "*"){
+		fmt.Printf("%d\n", (a*b))
+	}else if(op == "/"){
+		fmt.Printf("%d\n", (a/b))
+	}else{
+		fmt.Printf("Invalid operator is entered\n")
 	}
 }
 
